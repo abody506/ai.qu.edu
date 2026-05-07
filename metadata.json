@@ -1,0 +1,6 @@
+{
+  "name": "ai.qu.edu",
+  "description": "منصة ذكاء اصطناعي ذكية لجامعة القصيم.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
